@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+    {% block body %}
+        <main class="main">
+            <section class="content-container">
+                <div class="main-text-container">
+                    <h1>Login</h1>
+                </div>  
+                <form class="register-form" method="POST" action="/login">
+                    <fieldset>
+                        <label class="input-text" for="name">Insira seu usuário</label>
+      
+                        <input autofocus  autocomplete class="register-input" id="name" name="name" placeholder="" type="text" required>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <label class="input-text" for="senha">Insira sua senha</label>
+                        <input autofocus  autocomplete  class="register-input" id="senha" name="senha" placeholder="" type="text" required>
+                        <a href="/register">Não sou cadastrado</a>
+                    </fieldset>
+                    
+                    <button type="submit" name="submit-login" class="submit-register">Enviar</button>
+                </form>
+            </section>
+        </main>
+    {% endblock %}
